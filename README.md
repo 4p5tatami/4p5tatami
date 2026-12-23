@@ -1,4 +1,4 @@
-## Hi there 👋
+[This ain't a portfolio](https://4p5tatami.github.io)
 
 <!--
 **4p5tatami/4p5tatami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
